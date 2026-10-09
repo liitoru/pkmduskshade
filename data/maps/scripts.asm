@@ -1022,8 +1022,8 @@ INCLUDE "maps/Route30.asm"
 INCLUDE "maps/Route30BerrySpeechHouse.asm"
 INCLUDE "maps/Route31.asm"
 INCLUDE "maps/Route31VioletGate.asm"
-INCLUDE "maps/Route32.asm"
-INCLUDE "maps/Route32RuinsOfAlphGate.asm"
+INCLUDE "maps/DemoCave.asm"
+INCLUDE "maps/DemoForest.asm"
 
 
 SECTION "Routes 33-35 Scripts", ROMX
@@ -1079,7 +1079,7 @@ SECTION "Routes 48-49 Scripts", ROMX
 
 INCLUDE "maps/Route48.asm"
 INCLUDE "maps/Route49.asm"
-INCLUDE "maps/DemoCave.asm"
-INCLUDE "maps/DemoForest.asm"
+INCLUDE "maps/Route32.asm"
+INCLUDE "maps/Route32RuinsOfAlphGate.asm"
 
 ENDSECTION

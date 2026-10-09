@@ -19,6 +19,7 @@ DemoForest_MapScriptHeader:
 	object_event  6,  2, SPRITE_SCIENTIST, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, 0, OBJECTTYPE_SCRIPT, 0, DemoForestEndingNPC, -1
 	object_event 24, 18, SPRITE_CLERK, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, 0, OBJECTTYPE_SCRIPT, 0, DemoForestUltraBallScript, -1
 	object_event 35,  6, SPRITE_CLERK, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, 0, OBJECTTYPE_SCRIPT, 0, DemoForestHealNPC, -1
+	object_event 38,  6, SPRITE_YOUNGSTER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, 0, OBJECTTYPE_SCRIPT, 0, Route30Warp, -1
 
 GenericTrainerBugCatcherWillow:
 	generictrainer BUG_CATCHER, WILLOW, EVENT_BEAT_BUG_CATCHER_WILLOW, .SeenText, .BeatenText

@@ -39,9 +39,62 @@ Route30_MapScriptHeader:
 	object_event 27, 28, SPRITE_FISHER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, 0, OBJECTTYPE_GENERICTRAINER, 1, GenericTrainerFisherRalph, -1
 	object_event 34, 27, SPRITE_FISHER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, 0, OBJECTTYPE_GENERICTRAINER, 1, GenericTrainerFisherTully, -1
 	object_event 34, 29, SPRITE_FISHER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, 0, OBJECTTYPE_GENERICTRAINER, 1, GenericTrainerFisherWilton, -1
+	object_event  2, 22, SPRITE_YOUNGSTER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, 0, OBJECTTYPE_SCRIPT, 0, Route30Warp, -1
 	cuttree_event 39,  0, EVENT_ROUTE_30_CUT_TREE
 	fruittree_event 20,  6, FRUITTREE_ROUTE_30_1, SITRUS_BERRY, PAL_NPC_YELLOW
 	itemball_event 37,  9, ANTIDOTE, 1, EVENT_ROUTE_30_ANTIDOTE
+
+Route30Warp:
+	faceplayer
+	opentext
+	writetext Route30WarpText
+.Loop:
+	loadmenu .MenuHeader
+	verticalmenu
+	closewindow
+	ifequalfwd $1, .Route
+	ifequalfwd $2, .Cave
+	ifequalfwd $3, .Forest
+	endtext
+
+.Route
+	closetext
+	special FadeOutPalettes
+	pause 15
+	warpfacing UP, ROUTE_30, 2, 23
+	end
+
+.Cave
+	closetext
+	special FadeOutPalettes
+	pause 15
+	warpfacing UP, DEMO_CAVE, 30, 7
+	end
+
+.Forest
+	closetext
+	special FadeOutPalettes
+	pause 15
+	warpfacing UP, DEMO_FOREST, 38, 7
+	end
+
+.MenuHeader:
+	db MENU_BACKUP_TILES
+	menu_coords 0, 2, 15, 11
+	dw .MenuData2
+	db 1 ; default option
+
+.MenuData2:
+	db $80 ; flags
+	db 4 ; items
+	db "Route@"
+	db "Cave@"
+	db "Forest@"
+	db "Quit@"
+
+Route30WarpText:
+	text "Warp?"
+	done
 
 Route30Gift1:
 	applyonemovement PLAYER, step_right
