@@ -295,8 +295,19 @@ UpdateChannels:
 	jr nz, .ch2_rest
 	bit NOTE_NOISE_SAMPLING, [hl]
 	jr nz, .ch2_noise_sampling
+	bit NOTE_FREQ_OVERRIDE, [hl]
+	jr nz, .ch2_frequency_override
 	bit NOTE_VIBRATO_OVERRIDE, [hl]
 	jr nz, .ch2_vibrato_override
+	jr .ch2_check_duty_override
+
+.ch2_frequency_override
+	ld a, [wCurTrackFrequency]
+	ldh [rAUD2LOW], a
+	ld a, [wCurTrackFrequency + 1]
+	ldh [rAUD2HIGH], a
+	
+.ch2_check_duty_override
 	bit NOTE_DUTY_OVERRIDE, [hl]
 	ret z
 	ld a, [wCurTrackDuty]
@@ -337,9 +348,20 @@ UpdateChannels:
 	jr nz, .ch3_rest
 	bit NOTE_NOISE_SAMPLING, [hl]
 	jr nz, .ch3_noise_sampling
+	bit NOTE_FREQ_OVERRIDE, [hl]
+	jr nz, .ch3_frequency_override
 	bit NOTE_VIBRATO_OVERRIDE, [hl]
-	ret z
+	jr nz, .ch3_vibrato_override
+	ret
 
+.ch3_frequency_override
+	ld a, [wCurTrackFrequency]
+	ldh [rAUD3LOW], a
+	ret
+
+.ch3_vibrato_override
+	ld a, [wCurTrackDuty]
+	ldh [rAUD3LEN], a
 	ld a, [wCurTrackFrequency]
 	ldh [rAUD3LOW], a
 	ret
