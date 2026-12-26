@@ -6,6 +6,7 @@ Drumkits:
 	dr Drumkit4
 	dr Drumkit5
 	dr Drumkit6
+	dr Drumkit7
 
 Drumkit0:
 	dr Drum00    ; rest
@@ -105,6 +106,20 @@ Drumkit6:
 	dr Snare9
 	dr Snare9
 	dr Snare9
+Drumkit7:
+	dr Drum21
+	dr Snare12
+	dr Snare13
+	dr Snare8
+	dr Kick1
+	dr HiHat3
+	dr Drum05
+	dr Drum27
+	dr Drum28
+	dr Snare7
+	dr Snare6
+	dr Kick2
+	dr Crash2
 
 Drum00:
 ; unused
