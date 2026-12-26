@@ -18,7 +18,7 @@ Music_TitleScreen_Ch1:
 	octave 3
 	note C_, 16
 	note C_, 16
-	tempo 136
+	tempo 134
 	note_type 12, 11, 3
 	stereo_panning TRUE, TRUE
 	note D_, 4
@@ -904,559 +904,36 @@ Music_TitleScreen_Ch4:
 	rest 16
 	rest 8
 	stereo_panning TRUE, TRUE
-	octave 8
-	drum_note 2, 1
-	rest 1
-	drum_note 2, 1
-	rest 1
-	drum_note 2, 1
-	drum_note 2, 1
-	drum_note 2, 1
-	drum_note 2, 1
-	drum_note 2, 1
-	rest 1
-	stereo_panning TRUE, FALSE
-	drum_note 6, 1
-	rest 1
+	drum_speed 6
+	drum_note 2, 4
+	drum_note 2, 4
+	drum_note 2, 2
+	drum_note 2, 2
+	drum_note 2, 2
+	drum_note 2, 2
+.loop1:
 	stereo_panning TRUE, TRUE
+	sound_call .sub1
 	drum_note 2, 1
-	rest 1
-	stereo_panning TRUE, FALSE
-	drum_note 6, 1
-	rest 1
-	stereo_panning FALSE, TRUE
-	drum_note 8, 1
+	drum_note 2, 1
+	drum_note 2, 1
+	drum_note 2, 1
+	sound_loop 2, .loop1
+	sound_call .sub1
 	stereo_panning TRUE, TRUE
-	rest 1
-	drum_note 2, 1
-	drum_note 2, 1
-	drum_note 2, 1
-	rest 1
-	stereo_panning TRUE, FALSE
-	drum_note 6, 1
-	rest 1
-	stereo_panning TRUE, TRUE
-	drum_note 2, 1
-	rest 1
-	stereo_panning TRUE, FALSE
-	drum_note 6, 1
-	rest 1
-	stereo_panning TRUE, TRUE
-	drum_note 2, 1
-	rest 1
-	stereo_panning FALSE, TRUE
-	drum_note 8, 1
-	rest 1
-	stereo_panning TRUE, FALSE
-	drum_note 6, 1
-	rest 1
-	stereo_panning TRUE, TRUE
-	drum_note 2, 1
-	drum_note 2, 1
-	drum_note 2, 1
-	rest 1
-	stereo_panning TRUE, FALSE
-	drum_note 6, 1
-	rest 1
-	stereo_panning TRUE, TRUE
-	drum_note 2, 1
-	rest 1
-	stereo_panning TRUE, FALSE
-	drum_note 6, 1
-	rest 1
-	stereo_panning TRUE, TRUE
-	drum_note 2, 1
-	rest 1
-	stereo_panning FALSE, TRUE
-	drum_note 8, 1
-	rest 1
-	stereo_panning TRUE, FALSE
-	drum_note 6, 1
-	rest 1
-	stereo_panning TRUE, TRUE
-	drum_note 2, 1
-	drum_note 2, 1
-	drum_note 2, 1
-	rest 1
-	stereo_panning TRUE, FALSE
-	drum_note 6, 1
-	rest 1
-	stereo_panning TRUE, TRUE
-	drum_note 2, 1
-	rest 1
-	stereo_panning TRUE, FALSE
-	drum_note 6, 1
-	rest 1
-	stereo_panning TRUE, TRUE
-	drum_note 2, 1
-	rest 1
-	stereo_panning TRUE, FALSE
-	drum_note 6, 1
-	rest 1
-	drum_note 6, 1
-	rest 1
-	stereo_panning TRUE, TRUE
-	drum_note 2, 1
-	drum_note 2, 1
-	drum_note 2, 1
-	rest 1
+	drum_note 2, 2
+	drum_note 2, 2
+.loop2:
+	sound_call .sub1
 	drum_speed 6
 	drum_note 2, 1
 	drum_note 2, 1
 	drum_note 2, 1
 	drum_note 2, 1
-	drum_note 2, 2
-	rest 2
-	stereo_panning TRUE, FALSE
-	drum_note 6, 2
-	rest 2
+	sound_loop 3, .loop2
 	stereo_panning TRUE, TRUE
-	drum_note 2, 2
-	rest 2
-	stereo_panning TRUE, FALSE
-	drum_note 6, 2
-	rest 2
-	stereo_panning FALSE, TRUE
-	drum_note 8, 2
-	rest 2
-	stereo_panning TRUE, TRUE
-	drum_note 2, 2
-	drum_note 2, 2
-	drum_note 2, 2
-	rest 2
-	stereo_panning TRUE, FALSE
-	drum_note 6, 2
-	rest 2
-	stereo_panning TRUE, TRUE
-	drum_note 2, 2
-	rest 2
-	stereo_panning TRUE, FALSE
-	drum_note 6, 2
-	rest 2
-	stereo_panning TRUE, TRUE
-	drum_note 2, 2
-	rest 2
-	stereo_panning FALSE, TRUE
-	drum_note 8, 2
-	rest 2
-	stereo_panning TRUE, FALSE
-	drum_note 6, 2
-	rest 2
-	stereo_panning TRUE, TRUE
-	drum_note 2, 2
-	drum_note 2, 2
-	drum_note 2, 2
-	rest 2
-	stereo_panning TRUE, FALSE
-	drum_note 6, 2
-	rest 2
-	stereo_panning TRUE, TRUE
-	drum_note 2, 2
-	rest 2
-	stereo_panning TRUE, FALSE
-	drum_note 6, 2
-	rest 2
-	stereo_panning TRUE, TRUE
-	drum_note 2, 2
-	rest 2
-	stereo_panning FALSE, TRUE
-	drum_note 8, 2
-	rest 2
-	stereo_panning TRUE, FALSE
-	drum_note 6, 2
-	rest 2
-	stereo_panning TRUE, TRUE
-	drum_note 2, 2
-	drum_note 2, 2
-	drum_note 2, 2
-	rest 2
-	stereo_panning TRUE, FALSE
-	drum_note 6, 2
-	rest 2
-	stereo_panning TRUE, TRUE
-	drum_note 2, 2
-	rest 2
-	stereo_panning TRUE, FALSE
-	drum_note 6, 2
-	rest 2
-	stereo_panning TRUE, TRUE
-	drum_note 2, 2
-	rest 2
-	stereo_panning TRUE, FALSE
-	drum_note 6, 2
-	rest 2
-	drum_note 6, 2
-	stereo_panning TRUE, TRUE
-	rest 2
-	drum_note 2, 2
-	drum_note 2, 2
-	drum_note 2, 2
-	rest 2
-	drum_note 2, 1
-	drum_note 2, 1
-	drum_note 2, 1
-	drum_note 2, 1
-	drum_note 2, 2
-	rest 2
-	stereo_panning TRUE, FALSE
-	drum_note 6, 2
-	rest 2
-	stereo_panning TRUE, TRUE
-	drum_note 2, 2
-	rest 2
-	stereo_panning TRUE, FALSE
-	drum_note 6, 2
-	rest 2
-	stereo_panning FALSE, TRUE
-	drum_note 8, 2
-	rest 2
-	stereo_panning TRUE, TRUE
-	drum_note 2, 2
-	drum_note 2, 2
-	drum_note 2, 2
-	rest 2
-	stereo_panning TRUE, FALSE
-	drum_note 6, 2
-	rest 2
-	stereo_panning TRUE, TRUE
-	drum_note 2, 2
-	rest 2
-	stereo_panning TRUE, FALSE
-	drum_note 6, 2
-	rest 2
-	stereo_panning TRUE, TRUE
-	drum_note 2, 2
-	rest 2
-	stereo_panning FALSE, TRUE
-	drum_note 8, 2
-	rest 2
-	stereo_panning TRUE, FALSE
-	drum_note 6, 2
-	rest 2
-	stereo_panning TRUE, TRUE
-	drum_note 2, 2
-	drum_note 2, 2
-	drum_note 2, 2
-	rest 2
-	drum_note 2, 2
-	rest 2
-	drum_note 2, 2
-	rest 2
-	stereo_panning TRUE, FALSE
-	drum_note 6, 2
-	rest 2
-	stereo_panning TRUE, TRUE
-	drum_note 2, 2
-	rest 2
-	stereo_panning FALSE, TRUE
-	drum_note 8, 2
-	rest 2
-	stereo_panning TRUE, FALSE
-	drum_note 6, 2
-	rest 2
-	stereo_panning TRUE, TRUE
-	drum_note 2, 2
-	drum_note 2, 2
-	drum_note 2, 2
-	rest 2
-	stereo_panning TRUE, FALSE
-	drum_note 6, 2
-	rest 2
-	stereo_panning TRUE, TRUE
-	drum_note 2, 2
-	rest 2
-	stereo_panning TRUE, FALSE
-	drum_note 6, 2
-	rest 2
-	stereo_panning TRUE, TRUE
-	drum_note 2, 2
-	rest 2
-	stereo_panning TRUE, FALSE
-	drum_note 6, 2
-	rest 2
-	drum_note 6, 2
-	rest 2
-	stereo_panning TRUE, TRUE
-	drum_note 2, 2
-	drum_note 2, 2
-	drum_note 2, 2
-	rest 2
-	drum_note 2, 2
-	drum_note 2, 2
-	drum_note 2, 2
-	rest 2
-	stereo_panning TRUE, FALSE
-	drum_note 6, 2
-	rest 2
-	stereo_panning TRUE, TRUE
-	drum_note 2, 2
-	rest 2
-	stereo_panning TRUE, FALSE
-	drum_note 6, 2
-	rest 2
-	stereo_panning FALSE, TRUE
-	drum_note 8, 2
-	rest 2
-	stereo_panning TRUE, TRUE
-	drum_note 2, 2
-	drum_note 2, 2
-	drum_note 2, 2
-	rest 2
-	stereo_panning TRUE, FALSE
-	drum_note 6, 2
-	rest 2
-	stereo_panning TRUE, TRUE
-	drum_note 2, 2
-	rest 2
-	stereo_panning TRUE, FALSE
-	drum_note 6, 2
-	rest 2
-	stereo_panning TRUE, TRUE
-	drum_note 2, 2
-	rest 2
-	stereo_panning FALSE, TRUE
-	drum_note 8, 2
-	rest 2
-	stereo_panning TRUE, FALSE
-	drum_note 6, 2
-	rest 2
-	stereo_panning TRUE, TRUE
-	drum_note 2, 2
-	drum_note 2, 2
-	drum_note 2, 2
-	rest 2
-	stereo_panning TRUE, FALSE
-	drum_note 6, 2
-	rest 2
-	stereo_panning TRUE, TRUE
-	drum_note 2, 2
-	rest 2
-	stereo_panning TRUE, FALSE
-	drum_note 6, 2
-	rest 2
-	stereo_panning TRUE, TRUE
-	drum_note 2, 2
-	rest 2
-	stereo_panning FALSE, TRUE
-	drum_note 8, 2
-	rest 2
-	stereo_panning TRUE, FALSE
-	drum_note 6, 2
-	rest 2
-	stereo_panning TRUE, TRUE
-	drum_note 2, 2
-	drum_note 2, 2
-	drum_note 2, 2
-	rest 2
-	stereo_panning TRUE, FALSE
-	drum_note 6, 2
-	rest 2
-	stereo_panning TRUE, TRUE
-	drum_note 2, 2
-	rest 2
-	stereo_panning TRUE, FALSE
-	drum_note 6, 2
-	rest 2
-	stereo_panning TRUE, TRUE
-	drum_note 2, 2
-	rest 2
-	stereo_panning TRUE, FALSE
-	drum_note 6, 2
-	rest 2
-	drum_note 6, 2
-	rest 2
-	stereo_panning TRUE, TRUE
-	drum_note 2, 2
-	drum_note 2, 2
-	drum_note 2, 2
-	rest 2
-	drum_note 2, 1
-	drum_note 2, 1
-	drum_note 2, 1
-	drum_note 2, 1
-	drum_note 2, 2
-	rest 2
-	stereo_panning TRUE, FALSE
-	drum_note 6, 2
-	rest 2
-	stereo_panning TRUE, TRUE
-	drum_note 2, 2
-	rest 2
-	stereo_panning TRUE, FALSE
-	drum_note 6, 2
-	rest 2
-	stereo_panning FALSE, TRUE
-	drum_note 8, 2
-	rest 2
-	stereo_panning TRUE, TRUE
-	drum_note 2, 2
-	drum_note 2, 2
-	drum_note 2, 2
-	rest 2
-	stereo_panning TRUE, FALSE
-	drum_note 6, 2
-	rest 2
-	stereo_panning TRUE, TRUE
-	drum_note 2, 2
-	rest 2
-	stereo_panning TRUE, FALSE
-	drum_note 6, 2
-	rest 2
-	stereo_panning TRUE, TRUE
-	drum_note 2, 2
-	rest 2
-	stereo_panning FALSE, TRUE
-	drum_note 8, 2
-	rest 2
-	stereo_panning TRUE, FALSE
-	drum_note 6, 2
-	rest 2
-	stereo_panning TRUE, TRUE
-	drum_note 2, 2
-	drum_note 2, 2
-	drum_note 2, 2
-	rest 2
-	stereo_panning TRUE, FALSE
-	drum_note 6, 2
-	rest 2
-	stereo_panning TRUE, TRUE
-	drum_note 2, 2
-	rest 2
-	stereo_panning TRUE, FALSE
-	drum_note 6, 2
-	rest 2
-	stereo_panning TRUE, TRUE
-	drum_note 2, 2
-	rest 2
-	stereo_panning FALSE, TRUE
-	drum_note 8, 2
-	rest 2
-	stereo_panning TRUE, FALSE
-	drum_note 6, 2
-	rest 2
-	stereo_panning TRUE, TRUE
-	drum_note 2, 2
-	drum_note 2, 2
-	drum_note 2, 2
-	rest 2
-	drum_note 2, 2
-	drum_note 2, 2
-	drum_note 2, 2
-	rest 2
-	stereo_panning TRUE, FALSE
-	drum_note 6, 2
-	rest 2
-	stereo_panning TRUE, TRUE
-	drum_note 2, 2
-	rest 2
-	stereo_panning TRUE, FALSE
-	drum_note 6, 2
-	rest 2
-	drum_note 6, 2
-	rest 2
-	stereo_panning TRUE, TRUE
-	drum_note 2, 2
-	drum_note 2, 2
-	drum_note 2, 2
-	rest 2
-	drum_note 2, 1
-	drum_note 2, 1
-	drum_note 2, 1
-	drum_note 2, 1
-	drum_note 2, 2
-	rest 2
-	stereo_panning TRUE, FALSE
-	drum_note 6, 2
-	rest 2
-	stereo_panning TRUE, TRUE
-	drum_note 2, 2
-	rest 2
-	stereo_panning TRUE, FALSE
-	drum_note 6, 2
-	rest 2
-	stereo_panning FALSE, TRUE
-	drum_note 8, 2
-	rest 2
-	stereo_panning TRUE, TRUE
-	drum_note 2, 2
-	drum_note 2, 2
-	drum_note 2, 2
-	rest 2
-	stereo_panning TRUE, FALSE
-	drum_note 6, 2
-	rest 2
-	stereo_panning TRUE, TRUE
-	drum_note 2, 2
-	rest 2
-	stereo_panning TRUE, FALSE
-	drum_note 6, 2
-	rest 2
-	stereo_panning TRUE, TRUE
-	drum_note 2, 2
-	rest 2
-	stereo_panning FALSE, TRUE
-	drum_note 8, 2
-	rest 2
-	stereo_panning TRUE, FALSE
-	drum_note 6, 2
-	rest 2
-	stereo_panning TRUE, TRUE
-	drum_note 2, 2
-	drum_note 2, 2
-	drum_note 2, 2
-	rest 2
-	stereo_panning TRUE, FALSE
-	drum_note 6, 2
-	rest 2
-	stereo_panning TRUE, TRUE
-	drum_note 2, 2
-	rest 2
-	stereo_panning TRUE, FALSE
-	drum_note 6, 2
-	rest 2
-	stereo_panning TRUE, TRUE
-	drum_note 2, 2
-	rest 2
-	stereo_panning FALSE, TRUE
-	drum_note 8, 2
-	rest 2
-	stereo_panning TRUE, FALSE
-	drum_note 6, 2
-	rest 2
-	stereo_panning TRUE, TRUE
-	drum_note 2, 2
-	drum_note 2, 2
-	drum_note 2, 2
-	rest 2
-	stereo_panning TRUE, FALSE
-	drum_note 6, 2
-	rest 2
-	stereo_panning TRUE, TRUE
-	drum_note 2, 2
-	rest 2
-	stereo_panning TRUE, FALSE
-	drum_note 6, 2
-	rest 2
-	stereo_panning TRUE, TRUE
-	drum_note 2, 2
-	rest 2
-	drum_note 2, 2
-	rest 2
-	stereo_panning TRUE, FALSE
-	drum_note 6, 2
-	rest 2
-	stereo_panning TRUE, TRUE
-	drum_note 2, 2
-	drum_note 2, 2
-	drum_note 2, 2
-	drum_note 2, 2
-	drum_note 2, 2
-	drum_note 2, 2
-	drum_speed 6
 	sound_call .sub3
 	sound_call .sub3
-	octave 8
-	drum_speed 6
 	drum_note 12, 12
 	rest 4
 	drum_speed 12
@@ -1477,34 +954,15 @@ Music_TitleScreen_Ch4:
 	drum_note 2, 1
 	drum_note 2, 1
 	drum_note 2, 1
-	drum_note 1, 2
-	rest 6
-	drum_note 1, 2
-	rest 10
-	drum_note 1, 2
+.loop3:
+	drum_note 1, 8
+	drum_note 1, 12
 	drum_note 1, 2
 	drum_note 1, 2
-	rest 6
-	drum_note 1, 2
-	rest 6
-	drum_note 1, 2
-	rest 10
-	drum_note 1, 2
-	drum_note 1, 2
-	drum_note 1, 2
-	rest 6
-	drum_note 1, 2
-	rest 6
-	drum_note 1, 2
-	rest 10
-	drum_note 1, 2
-	drum_note 1, 2
-	drum_note 1, 2
-	rest 6
-	drum_note 1, 2
-	rest 6
-	drum_note 1, 2
-	rest 6
+	drum_note 1, 8
+	sound_loop 3, .loop3
+	drum_note 1, 8
+	drum_note 1, 8
 	drum_speed 8
 	drum_note 1, 2
 	drum_note 1, 2
@@ -1513,10 +971,8 @@ Music_TitleScreen_Ch4:
 	drum_note 1, 2
 	drum_note 1, 2
 	drum_speed 6
-	drum_note 1, 8
-	octave 1
-	drum_speed 12
-	rest 12
+	drum_note 1, 16
+	rest 16
 	sound_ret
 
 .sub3:
@@ -1527,33 +983,75 @@ Music_TitleScreen_Ch4:
 	drum_note 1, 2
 	drum_note 1, 2
 	sound_loop 6, .loop4
-	octave 8
-	drum_note 1, 2
-	drum_speed 1
-	rest 4
 	drum_speed 8
-	rest 2
-	drum_speed 6
-	drum_note 1, 2
-	drum_speed 1
-	rest 4
-	drum_speed 8
-	rest 2
-	drum_speed 6
+	drum_note 1, 4
+	drum_note 1, 4
 	drum_note 1, 1
-	drum_speed 1
-	rest 2
-	drum_speed 6
 	drum_note 1, 1
-	drum_speed 1
-	rest 2
-	drum_speed 6
 	drum_note 1, 1
-	drum_speed 1
-	rest 2
-	drum_speed 6
 	drum_note 1, 1
-	drum_speed 1
-	rest 2
 	drum_speed 6
+	sound_ret
+
+.sub1:
+	drum_note 2, 4
+	stereo_panning TRUE, FALSE
+	drum_note 6, 4
+	stereo_panning TRUE, TRUE
+	drum_note 2, 4
+	stereo_panning TRUE, FALSE
+	drum_note 6, 4
+	stereo_panning FALSE, TRUE
+	drum_note 8, 4
+	stereo_panning TRUE, TRUE
+	drum_note 2, 2
+	drum_note 2, 2
+	drum_note 2, 4
+	stereo_panning TRUE, FALSE
+	drum_note 6, 4
+	stereo_panning TRUE, TRUE
+	drum_note 2, 4
+	stereo_panning TRUE, FALSE
+	drum_note 6, 4
+	stereo_panning TRUE, TRUE
+	drum_note 2, 4
+	stereo_panning FALSE, TRUE
+	drum_note 8, 4
+	stereo_panning TRUE, FALSE
+	drum_note 6, 4
+	stereo_panning TRUE, TRUE
+	drum_note 2, 2
+	drum_note 2, 2
+	drum_note 2, 4
+	stereo_panning TRUE, FALSE
+	drum_note 6, 4
+	stereo_panning TRUE, TRUE
+	drum_note 2, 4
+	stereo_panning TRUE, FALSE
+	drum_note 6, 4
+	stereo_panning TRUE, TRUE
+	drum_note 2, 4
+	stereo_panning FALSE, TRUE
+	drum_note 8, 4
+	stereo_panning TRUE, FALSE
+	drum_note 6, 4
+	stereo_panning TRUE, TRUE
+	drum_note 2, 2
+	drum_note 2, 2
+	drum_note 2, 4
+	stereo_panning TRUE, FALSE
+	drum_note 6, 4
+	stereo_panning TRUE, TRUE
+	drum_note 2, 4
+	stereo_panning TRUE, FALSE
+	drum_note 6, 4
+	stereo_panning TRUE, TRUE
+	drum_note 2, 4
+	stereo_panning TRUE, FALSE
+	drum_note 6, 4
+	drum_note 6, 4
+	stereo_panning TRUE, TRUE
+	drum_note 2, 2
+	drum_note 2, 2
+	drum_note 2, 4
 	sound_ret
