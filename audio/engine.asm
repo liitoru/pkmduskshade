@@ -362,6 +362,8 @@ UpdateChannels:
 	ret
 
 .ch3_vibrato_override
+	ld a, [wCurTrackDuty]
+	ldh [rAUD3LEN], a
 	ld a, [wCurTrackFrequency]
 	ldh [rAUD3LOW], a
 
