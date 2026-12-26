@@ -357,8 +357,6 @@ UpdateChannels:
 .ch3_frequency_override
 	ld a, [wCurTrackFrequency]
 	ldh [rAUD3LOW], a
-	ld a, [wCurTrackFrequency + 1]
-	ldh [rAUD3HIGH], a
 	ret
 
 .ch3_vibrato_override
@@ -366,6 +364,7 @@ UpdateChannels:
 	ldh [rAUD3LEN], a
 	ld a, [wCurTrackFrequency]
 	ldh [rAUD3LOW], a
+	ret
 
 .ch3_rest
 	; mute ch3
