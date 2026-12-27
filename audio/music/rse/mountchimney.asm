@@ -6,7 +6,6 @@ Music_MountChimneyRSE:
 	channel 4, Music_MountChimneyRSE_Ch4
 
 Music_MountChimneyRSE_Ch1:
-	; Ferro Cave theme
 	volume 7, 7
 	tempo 224
 	note_type 12, 15, 8
@@ -107,14 +106,15 @@ Music_MountChimneyRSE_Ch1:
 	rest 3
 	note_type 12, 15, 8
 	rest 11
-	volume_envelope 10, 4
-	duty_cycle 1
+	duty_cycle 2
+	octave 3
+	volume_envelope 7, 4
 	note D_, 1
 	rest 2
-	octave 1
+	octave 2
 	note A#, 1
 	rest 10
-	octave 2
+	octave 3
 	note D_, 1
 	rest 1
 	note D#, 1
@@ -134,16 +134,16 @@ Music_MountChimneyRSE_Ch1:
 	note C#, 1
 	rest 1
 	note C_, 1
-	octave 1
+	octave 2
 	note A#, 1
 	rest 4
-	octave 2
+	octave 3
 	note C_, 1
 	rest 1
 	note D_, 1
 	rest 7
-	octave 3
 	volume_envelope 2, -7
+	duty_cycle 1
 	note D_, 7
 	volume_envelope 10, 7
 	note C_, 1
@@ -356,9 +356,9 @@ Music_MountChimneyRSE_Ch2:
 	volume_envelope 10, 7
 	note F#, 1
 	rest 1
-	octave 2
-	volume_envelope 10, 4
 	duty_cycle 3
+	octave 2
+	volume_envelope 8, 4
 	note D_, 1
 	note D#, 1
 	note D_, 1
@@ -367,81 +367,94 @@ Music_MountChimneyRSE_Ch2:
 	note A#, 1
 	note A_, 1
 	note G_, 2
-	rest 1
+	octave 2
 	note G_, 1
-	note A#, 1
-	rest 1
+	octave 1
 	note G_, 1
 	octave 2
+	note A#, 1
+	rest 1
+	octave 1
+	note G_, 1
+	octave 3
 	note D_, 1
 	octave 1
 	note G_, 2
-	octave 2
+	octave 3
 	note D#, 1
 	octave 1
 	note G_, 1
 	rest 1
-	octave 2
+	octave 3
 	note C_, 1
 	octave 1
 	note G_, 1
-	note A_, 1
-	note F_, 2
-	note A_, 1
-	note F_, 1
 	octave 2
-	note C_, 1
-	octave 1
 	note A_, 1
-	note F_, 1
-	octave 2
-	note C_, 1
 	octave 1
 	note F_, 2
 	octave 2
+	note A_, 1
+	octave 1
+	note F_, 1
+	octave 3
+	note C_, 1
+	octave 2
+	note A_, 1
+	octave 1
+	note F_, 1
+	octave 3
+	note C_, 1
+	octave 1
+	note F_, 2
+	octave 3
 	note C_, 1
 	octave 1
 	note F_, 1
-	octave 2
+	octave 3
 	note D_, 1
-	octave 1
+	octave 2
 	note A#, 1
+	octave 1
 	note F_, 1
 	note F#, 1
 	note G_, 2
 	rest 1
 	note G_, 1
 	rest 1
-	octave 2
+	octave 3
 	note D_, 1
 	octave 1
 	note G_, 1
-	octave 2
+	octave 3
 	note D_, 1
 	octave 1
 	note G_, 2
 	rest 1
 	note G_, 1
 	rest 1
-	octave 2
+	octave 3
 	note D_, 1
 	octave 1
 	note G_, 1
-	octave 2
+	octave 3
 	note D_, 1
 	octave 1
 	note F_, 2
+	octave 2
 	note A_, 1
+	octave 1
 	note F_, 1
+	octave 2
 	note A_, 1
 	note A#, 1
-	note F_, 1
-	octave 2
-	note C#, 1
 	octave 1
+	note F_, 1
+	octave 3
+	note C#, 1
 	duty_cycle 2
-	note A_, 1
 	octave 2
+	note A_, 1
 	rest 1
 	volume_envelope 4, 6
 	note D_, 1
@@ -589,11 +602,11 @@ Music_MountChimneyRSE_Ch3:
 	sound_call .sub2
 	note_type 12, 1, 6
 	vibrato 0, 1, 3
-	note F_, 1
+	note F#, 1
 	note_type 6, 1, 9
 	rest 2
 	note_type 12, 1, 6
-	note F_, 1
+	note F#, 1
 	note_type 6, 1, 9
 	rest 2
 	note_type 12, 1, 6
@@ -614,11 +627,11 @@ Music_MountChimneyRSE_Ch3:
 	sound_call .sub2
 	note_type 12, 1, 6
 	vibrato 0, 1, 3
-	note F_, 1
+	note F#, 1
 	note_type 6, 1, 9
 	rest 2
 	note_type 12, 1, 6
-	note F_, 1
+	note F#, 1
 	note_type 6, 1, 9
 	rest 2
 	note_type 12, 1, 6
