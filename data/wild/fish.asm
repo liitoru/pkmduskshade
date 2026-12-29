@@ -94,9 +94,9 @@ ENDM
 	fishentry 100 percent,     SEAKING,    40
 
 .Pond_Old:
-	fishentry  70 percent + 1, MAGIKARP,   10
-	fishentry  85 percent + 1, POLIWAG,    10
-	fishentry 100 percent,     REMORAID,   10
+	fishentry  70 percent + 1, MAGIKARP,   29
+	fishentry  85 percent + 1, POLIWAG,    29
+	fishentry 100 percent,     REMORAID,   29
 .Pond_Good:
 	fishentry  35 percent,     MAGIKARP,   20
 	fishentry  70 percent,     POLIWAG,    20

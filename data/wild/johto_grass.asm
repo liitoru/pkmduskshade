@@ -2296,4 +2296,32 @@
 	wildmon 32, GOLBAT
 	end_grass_wildmons
 
+	def_grass_wildmons DEMO_FOREST
+	db 4 percent ; encounter rate
+	; morn
+	wildmon 30, BUTTERFREE
+	wildmon 30, GLOOM
+	wildmon 31, PIDGEOTTO
+	wildmon 31, MUNCHLAX
+	wildmon 30, PIDGEOTTO
+	wildmon 31, GLOOM
+	wildmon 32, BELLOSSOM
+	; day
+	wildmon 30, BUTTERFREE
+	wildmon 30, GLOOM
+	wildmon 31, PIDGEOTTO
+	wildmon 31, MUNCHLAX
+	wildmon 30, PIDGEOTTO
+	wildmon 31, GLOOM
+	wildmon 32, BELLOSSOM
+	; nite
+	wildmon 30, BEEDRILL
+	wildmon 30, GLOOM
+	wildmon 31, NOCTOWL
+	wildmon 31, MUNCHLAX
+	wildmon 30, NOCTOWL
+	wildmon 31, GLOOM
+	wildmon 32, VILEPLUME
+	end_grass_wildmons
+
 	db -1 ; end
